@@ -28,7 +28,6 @@ export const GigyaOP = {
 export var GigyaOidcClient = {
    Authority: `https://fidm.us1.gigya.com/oidc/op/v1.0/3__NKd98KtcRCL_Z98TO7bbTtMhZqe83A4hOjMA2wblxL8PAoduwgW9FTvdQ6OqYIB`,
    ClientId: 'AHwiThd52-bPTYYXq0UFOosC',
-   ClientSecret:''
 }
 
 const prefix = '/authentication';

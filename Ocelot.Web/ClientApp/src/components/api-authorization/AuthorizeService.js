@@ -212,7 +212,6 @@ export class AuthorizeService {
         return {
             authority: GigyaOidcClient.Authority,
             client_id: GigyaOidcClient.ClientId,
-            client_secret: GigyaOidcClient.ClientSecret,
             display:'popup',
             redirect_uri:"https://localhost:7001/authentication/login-callback",
             popup_redirect_uri:"https://localhost:7001/authentication/login-callback",
